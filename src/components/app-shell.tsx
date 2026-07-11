@@ -11,7 +11,10 @@ export function AppShell({
   return (
     <div className="min-h-screen bg-sand">
       <header className="border-b border-stone-200 bg-white/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <div
+          className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4"
+          style={{ paddingTop: "calc(env(safe-area-inset-top, 0px) + 1rem)" }}
+        >
           <h1 className="text-2xl font-semibold text-pine">{title}</h1>
           <nav className="flex gap-4 text-sm text-stone-700">
             <Link href="/">首页</Link>

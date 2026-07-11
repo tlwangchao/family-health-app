@@ -50,4 +50,25 @@ export interface DailyRecord {
 export interface FamilyDashboardState {
   activeMemberId: string;
   records: DailyRecord[];
+  interactions: FamilyInteraction[];
+  goals: FamilyGoal[];
+  completedTaskIds: string[];
+}
+
+export type InteractionType = "encourage" | "remind";
+
+export interface FamilyInteraction {
+  id: string;
+  memberId: string;
+  targetMemberId?: string;
+  type: InteractionType;
+  message: string;
+  createdAt: string;
+}
+
+export interface FamilyGoal {
+  id: string;
+  title: string;
+  scope: "family" | "father" | "mother";
+  targetCount: number;
 }

@@ -8,9 +8,18 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
   background: #f6f1e8;
   color: #1f2937;
   font-family: "PingFang SC", "Noto Sans SC", sans-serif;
+}
+
+@media (display-mode: standalone) {
+  body {
+    background:
+      radial-gradient(circle at top, rgba(41, 92, 70, 0.12), transparent 32%),
+      #f6f1e8;
+  }
 }
 
 a {
